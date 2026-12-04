@@ -1,0 +1,16 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local tooling output
+node_modules/
+dist/
+.cache/
+
+# Generated diagram exports (diagrams are Mermaid source in markdown)
+*.png
+*.svg
+!problems/**/images/*.svg
