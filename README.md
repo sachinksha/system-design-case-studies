@@ -69,3 +69,7 @@ git init
 git add .
 git commit -m "Initial commit: chat system case study"
 ```
+
+## License
+
+All rights reserved. You're welcome to read and learn from these notes; please don't copy or republish them. Short quotations with a link back are fine. See [LICENSE](LICENSE).
