@@ -70,6 +70,10 @@ git add .
 git commit -m "Initial commit: chat system case study"
 ```
 
+## Support
+
+If this is useful to you, you can [support the developer on Ko-fi](https://ko-fi.com/sachinkiranshah). It's entirely optional and doesn't unlock anything.
+
 ## License
 
 All rights reserved. You're welcome to read and learn from these notes; please don't copy or republish them. Short quotations with a link back are fine. See [LICENSE](LICENSE).
